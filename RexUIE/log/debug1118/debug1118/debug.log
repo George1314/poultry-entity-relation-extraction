@@ -1,0 +1,732 @@
+2025/11/18 13:15:29 - root - INFO - output dir for rank 0: /root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/debug1118
+2025/11/18 13:15:29 - root - INFO - training args:
+2025/11/18 13:15:29 - root - INFO - __cached__setup_devices: cuda:0
+_n_gpu: 1
+adafactor: False
+adam_beta1: 0.9
+adam_beta2: 0.999
+adam_epsilon: 1e-08
+auto_find_batch_size: False
+bert_model_dir: /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+bf16: False
+bf16_full_eval: False
+data_seed: None
+dataloader_drop_last: False
+dataloader_num_workers: 0
+dataloader_pin_memory: True
+ddp_backend: None
+ddp_broadcast_buffers: None
+ddp_bucket_cap_mb: None
+ddp_find_unused_parameters: None
+ddp_timeout: 43200
+debug: []
+deepspeed: None
+deepspeed_plugin: None
+disable_tqdm: False
+dispatch_batches: None
+distributed_state: Distributed environment: MULTI_GPU  Backend: nccl
+Num processes: 1
+Process index: 0
+Local process index: 0
+Device: cuda:0
+
+do_eval: True
+do_predict: False
+do_pretrain: False
+do_train: True
+eval_accumulation_steps: None
+eval_delay: 0
+eval_steps: None
+evaluation_strategy: epoch
+fp16: True
+fp16_backend: auto
+fp16_full_eval: False
+fp16_opt_level: O1
+fsdp: []
+fsdp_config: {'min_num_params': 0, 'xla': False, 'xla_fsdp_grad_ckpt': False}
+fsdp_min_num_params: 0
+fsdp_transformer_layer_cls_to_wrap: None
+full_determinism: False
+gradient_accumulation_steps: 1
+gradient_checkpointing: False
+greater_is_better: True
+group_by_length: False
+half_precision_backend: auto
+hub_always_push: False
+hub_model_id: None
+hub_private_repo: False
+hub_strategy: every_save
+hub_token: None
+ignore_data_skip: False
+include_inputs_for_metrics: False
+jit_mode_eval: False
+label_names: None
+label_smoothing_factor: 0.0
+learning_rate: 2e-05
+length_column_name: length
+load_best_model_at_end: True
+load_checkpoint: /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+local_rank: 0
+log_level: info
+log_level_replica: warning
+log_on_each_node: True
+logging_dir: /root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/runs/Nov18_13-15-29_74c570b27e11
+logging_first_step: False
+logging_nan_inf_filter: True
+logging_steps: 10
+logging_strategy: steps
+lr_scheduler_type: linear
+max_grad_norm: 1.0
+max_steps: -1
+metric_for_best_model: f1
+mp_parameters: 
+no_cuda: False
+num_train_epochs: 10.0
+optim: adamw_torch
+optim_args: None
+output_dir: /root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/debug1118
+overwrite_output_dir: False
+past_index: -1
+per_device_eval_batch_size: 16
+per_device_train_batch_size: 16
+per_gpu_eval_batch_size: None
+per_gpu_train_batch_size: None
+prediction_loss_only: False
+push_to_hub: False
+push_to_hub_model_id: None
+push_to_hub_organization: None
+push_to_hub_token: None
+ray_scope: last
+remove_unused_columns: False
+report_to: []
+resume_from_checkpoint: None
+run_name: debug1118
+save_on_each_node: False
+save_safetensors: False
+save_steps: 500
+save_strategy: epoch
+save_total_limit: 10
+seed: 42
+sharded_ddp: []
+skip_memory_metrics: True
+task_metrics: span
+test_only: False
+tf32: None
+torch_compile: False
+torch_compile_backend: None
+torch_compile_mode: None
+torchdynamo: None
+tpu_metrics_debug: False
+tpu_num_cores: None
+use_cpu: False
+use_ipex: False
+use_legacy_prediction_loop: False
+use_mps_device: False
+verbose_debug: True
+warmup_ratio: 0.1
+warmup_steps: 0
+weight_decay: 0.01
+2025/11/18 13:15:29 - root - INFO - data args:
+2025/11/18 13:15:29 - root - INFO - data_path: /root/data1/lwtdisk/UIE202509/RexUIE/Data
+empty_sampling_rate: 1
+hint_max_len: 256
+in_low_res: False
+info_type_max_len: 125
+max_len: 512
+negative_sampling_rate: 1
+prefix_string_max_len: 125
+stride_len: 32
+2025/11/18 13:15:29 - root - INFO - model args:
+2025/11/18 13:15:29 - root - INFO - attention_probs_dropout_prob: 0.3
+hidden_dropout_prob: 0.3
+hidden_size: 1024
+num_attention_heads: 1
+2025/11/18 13:15:29 - root - INFO - loading tokenizer from /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+2025/11/18 13:15:29 - root - INFO - loading model from /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+2025/11/18 13:15:30 - root - INFO - loading checkpoint from /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+2025/11/18 13:15:30 - root - INFO - Loading data from /root/data1/lwtdisk/UIE202509/RexUIE/Data/train.json
+2025/11/18 13:15:30 - root - INFO - Tokenizing data and dump to /root/data1/lwtdisk/UIE202509/RexUIE/Data/tokenized_train.json
+2025/11/18 13:15:31 - root - WARNING - rank 0 tokenizing done
+2025/11/18 13:15:31 - root - INFO - Merging tokenized data from each process !
+2025/11/18 13:15:31 - root - INFO - Merge Done and delete temp files!
+2025/11/18 13:15:32 - root - INFO - Loading data from /root/data1/lwtdisk/UIE202509/RexUIE/Data/dev.json
+2025/11/18 13:15:32 - root - INFO - data loading finished
+2025/11/18 13:15:32 - root - INFO - initializing trainer
+2025/11/18 13:15:33 - root - INFO - ********************
+2025/11/18 13:15:33 - root - INFO - for debug at global step 0
+2025/11/18 13:15:33 - root - INFO - ----------
+2025/11/18 13:15:33 - root - INFO - sample 0 sent: [CLS] [PREFIX] 疾 病 : 鸡 突 变 膝 螨 [TYPE] 临 床 症 状 ( 症 状 ) [PREFIX] 鸡 类 型 : 鸡 只 [TYPE] 发 病 症 状 ( 症 状 ) [SEP] 鸡 突 变 膝 螨 如 不 及 时 治 疗 ， 可 引 起 关 节 炎 ， 趾 骨 坏 死 而 发 生 畸 形 ， 鸡 只 行 走 困 难 ， 采 食 下 降 ， 生 长 缓 慢 ， 产 蛋 下 降 。 [SEP] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD]
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: [TYPE](临) -> 炎(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: [TYPE](临) -> 死(而)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: [TYPE](临) -> 形(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: [TYPE](临) -> 难(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: [TYPE](临) -> 降(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: [TYPE](临) -> 慢(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: [TYPE](临) -> 降(。)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: [TYPE](发) -> 难(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 关(节) -> [TYPE](临)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 关(节) -> 炎(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 趾(骨) -> [TYPE](临)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 趾(骨) -> 死(而)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 畸(形) -> [TYPE](临)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 畸(形) -> 形(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 行(走) -> [TYPE](临)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 行(走) -> [TYPE](发)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 行(走) -> 难(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 采(食) -> [TYPE](临)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 采(食) -> 降(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 生(长) -> [TYPE](临)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 生(长) -> 慢(，)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 产(蛋) -> [TYPE](临)
+2025/11/18 13:15:33 - root - INFO - sample 0 bound: 产(蛋) -> 降(。)
+2025/11/18 13:15:33 - root - INFO - ********************
+2025/11/18 13:15:39 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:15:39 - root - INFO -   Num examples = 50
+2025/11/18 13:15:39 - root - INFO -   Batch size = 16
+2025/11/18 13:15:42 - root - INFO - metric span ...
+2025/11/18 13:15:42 - root - INFO - {'eval_precision': 0.4600638977634313, 'eval_recall': 0.3144104803492763, 'eval_f1': 0.37354085598279996, 'eval_pred_num': 313, 'eval_gold_num': 458, 'eval_correct_num': 144, 'eval_runtime': 2.2823, 'eval_samples_per_second': 21.908, 'eval_steps_per_second': 1.753}
+2025/11/18 13:15:50 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:15:50 - root - INFO -   Num examples = 50
+2025/11/18 13:15:50 - root - INFO -   Batch size = 16
+2025/11/18 13:15:52 - root - INFO - metric span ...
+2025/11/18 13:15:52 - root - INFO - {'eval_precision': 0.6984924623112069, 'eval_recall': 0.30349344978159315, 'eval_f1': 0.42313546418899617, 'eval_pred_num': 199, 'eval_gold_num': 458, 'eval_correct_num': 139, 'eval_runtime': 1.8974, 'eval_samples_per_second': 26.352, 'eval_steps_per_second': 2.108}
+2025/11/18 13:15:52 - root - INFO - Achieves best performance, 0.4231 higher than 0.3735
+2025/11/18 13:16:00 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:16:00 - root - INFO -   Num examples = 50
+2025/11/18 13:16:00 - root - INFO -   Batch size = 16
+2025/11/18 13:16:02 - root - INFO - metric span ...
+2025/11/18 13:16:02 - root - INFO - {'eval_precision': 0.6369426751590328, 'eval_recall': 0.43668122270732823, 'eval_f1': 0.5181347149775122, 'eval_pred_num': 314, 'eval_gold_num': 458, 'eval_correct_num': 200, 'eval_runtime': 1.9637, 'eval_samples_per_second': 25.463, 'eval_steps_per_second': 2.037}
+2025/11/18 13:16:02 - root - INFO - Achieves best performance, 0.5181 higher than 0.4231
+2025/11/18 13:16:10 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:16:10 - root - INFO -   Num examples = 50
+2025/11/18 13:16:10 - root - INFO -   Batch size = 16
+2025/11/18 13:16:12 - root - INFO - metric span ...
+2025/11/18 13:16:12 - root - INFO - {'eval_precision': 0.6352583586624209, 'eval_recall': 0.456331877729158, 'eval_f1': 0.5311308766983495, 'eval_pred_num': 329, 'eval_gold_num': 458, 'eval_correct_num': 209, 'eval_runtime': 1.9471, 'eval_samples_per_second': 25.679, 'eval_steps_per_second': 2.054}
+2025/11/18 13:16:12 - root - INFO - Achieves best performance, 0.5311 higher than 0.5181
+2025/11/18 13:16:20 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:16:20 - root - INFO -   Num examples = 50
+2025/11/18 13:16:20 - root - INFO -   Batch size = 16
+2025/11/18 13:16:22 - root - INFO - metric span ...
+2025/11/18 13:16:22 - root - INFO - {'eval_precision': 0.6754385964910306, 'eval_recall': 0.5043668122269641, 'eval_f1': 0.577499999950907, 'eval_pred_num': 342, 'eval_gold_num': 458, 'eval_correct_num': 231, 'eval_runtime': 1.989, 'eval_samples_per_second': 25.138, 'eval_steps_per_second': 2.011}
+2025/11/18 13:16:22 - root - INFO - Achieves best performance, 0.5775 higher than 0.5311
+2025/11/18 13:16:30 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:16:30 - root - INFO -   Num examples = 50
+2025/11/18 13:16:30 - root - INFO -   Batch size = 16
+2025/11/18 13:16:32 - root - INFO - metric span ...
+2025/11/18 13:16:32 - root - INFO - {'eval_precision': 0.6256830601091187, 'eval_recall': 0.49999999999989087, 'eval_f1': 0.555825242668935, 'eval_pred_num': 366, 'eval_gold_num': 458, 'eval_correct_num': 229, 'eval_runtime': 1.9717, 'eval_samples_per_second': 25.359, 'eval_steps_per_second': 2.029}
+2025/11/18 13:16:40 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:16:40 - root - INFO -   Num examples = 50
+2025/11/18 13:16:40 - root - INFO -   Batch size = 16
+2025/11/18 13:16:42 - root - INFO - metric span ...
+2025/11/18 13:16:42 - root - INFO - {'eval_precision': 0.6225895316802693, 'eval_recall': 0.49344978165928094, 'eval_f1': 0.5505481120090007, 'eval_pred_num': 363, 'eval_gold_num': 458, 'eval_correct_num': 226, 'eval_runtime': 2.0177, 'eval_samples_per_second': 24.781, 'eval_steps_per_second': 1.982}
+2025/11/18 13:16:51 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:16:51 - root - INFO -   Num examples = 50
+2025/11/18 13:16:51 - root - INFO -   Batch size = 16
+2025/11/18 13:16:53 - root - INFO - metric span ...
+2025/11/18 13:16:53 - root - INFO - {'eval_precision': 0.6126582278479462, 'eval_recall': 0.5283842794758672, 'eval_f1': 0.5674091441470918, 'eval_pred_num': 395, 'eval_gold_num': 458, 'eval_correct_num': 242, 'eval_runtime': 2.0275, 'eval_samples_per_second': 24.661, 'eval_steps_per_second': 1.973}
+2025/11/18 13:17:01 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:17:01 - root - INFO -   Num examples = 50
+2025/11/18 13:17:01 - root - INFO -   Batch size = 16
+2025/11/18 13:17:03 - root - INFO - metric span ...
+2025/11/18 13:17:03 - root - INFO - {'eval_precision': 0.6455026455024747, 'eval_recall': 0.5327510917029404, 'eval_f1': 0.5837320573665862, 'eval_pred_num': 378, 'eval_gold_num': 458, 'eval_correct_num': 244, 'eval_runtime': 2.0139, 'eval_samples_per_second': 24.828, 'eval_steps_per_second': 1.986}
+2025/11/18 13:17:03 - root - INFO - Achieves best performance, 0.5837 higher than 0.5775
+2025/11/18 13:17:11 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:17:11 - root - INFO -   Num examples = 50
+2025/11/18 13:17:11 - root - INFO -   Batch size = 16
+2025/11/18 13:17:13 - root - INFO - metric span ...
+2025/11/18 13:17:13 - root - INFO - {'eval_precision': 0.6281407035174301, 'eval_recall': 0.5458515283841603, 'eval_f1': 0.5841121494828194, 'eval_pred_num': 398, 'eval_gold_num': 458, 'eval_correct_num': 250, 'eval_runtime': 1.9969, 'eval_samples_per_second': 25.039, 'eval_steps_per_second': 2.003}
+2025/11/18 13:17:13 - root - INFO - Achieves best performance, 0.5841 higher than 0.5837
+2025/11/18 13:17:16 - root - INFO - ***** Running Test *****
+2025/11/18 13:17:16 - root - INFO -   Num examples = 50
+2025/11/18 13:17:16 - root - INFO -   Batch size = 16
+2025/11/18 13:17:18 - root - INFO - metric span ...
+2025/11/18 13:17:18 - root - INFO - {'test_precision': 0.6297229219141991, 'test_recall': 0.5458515283841603, 'test_f1': 0.5847953215875447, 'test_pred_num': 397, 'test_gold_num': 458, 'test_correct_num': 250, 'test_runtime': 1.9826, 'test_samples_per_second': 25.22, 'test_steps_per_second': 2.018}
+2025/11/18 13:17:18 - root - INFO - {'test_precision': 0.6297229219141991, 'test_recall': 0.5458515283841603, 'test_f1': 0.5847953215875447, 'test_pred_num': 397, 'test_gold_num': 458, 'test_correct_num': 250, 'test_runtime': 1.9826, 'test_samples_per_second': 25.22, 'test_steps_per_second': 2.018}
+2025/11/18 13:19:39 - root - INFO - output dir for rank 0: /root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/debug1118
+2025/11/18 13:19:39 - root - INFO - training args:
+2025/11/18 13:19:39 - root - INFO - __cached__setup_devices: cuda:0
+_n_gpu: 1
+adafactor: False
+adam_beta1: 0.9
+adam_beta2: 0.999
+adam_epsilon: 1e-08
+auto_find_batch_size: False
+bert_model_dir: /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+bf16: False
+bf16_full_eval: False
+data_seed: None
+dataloader_drop_last: False
+dataloader_num_workers: 0
+dataloader_pin_memory: True
+ddp_backend: None
+ddp_broadcast_buffers: None
+ddp_bucket_cap_mb: None
+ddp_find_unused_parameters: None
+ddp_timeout: 43200
+debug: []
+deepspeed: None
+deepspeed_plugin: None
+disable_tqdm: False
+dispatch_batches: None
+distributed_state: Distributed environment: MULTI_GPU  Backend: nccl
+Num processes: 1
+Process index: 0
+Local process index: 0
+Device: cuda:0
+
+do_eval: True
+do_predict: False
+do_pretrain: False
+do_train: True
+eval_accumulation_steps: None
+eval_delay: 0
+eval_steps: None
+evaluation_strategy: epoch
+fp16: True
+fp16_backend: auto
+fp16_full_eval: False
+fp16_opt_level: O1
+fsdp: []
+fsdp_config: {'min_num_params': 0, 'xla': False, 'xla_fsdp_grad_ckpt': False}
+fsdp_min_num_params: 0
+fsdp_transformer_layer_cls_to_wrap: None
+full_determinism: False
+gradient_accumulation_steps: 1
+gradient_checkpointing: False
+greater_is_better: True
+group_by_length: False
+half_precision_backend: auto
+hub_always_push: False
+hub_model_id: None
+hub_private_repo: False
+hub_strategy: every_save
+hub_token: None
+ignore_data_skip: False
+include_inputs_for_metrics: False
+jit_mode_eval: False
+label_names: None
+label_smoothing_factor: 0.0
+learning_rate: 2e-05
+length_column_name: length
+load_best_model_at_end: True
+load_checkpoint: /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+local_rank: 0
+log_level: info
+log_level_replica: warning
+log_on_each_node: True
+logging_dir: /root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/runs/Nov18_13-19-39_74c570b27e11
+logging_first_step: False
+logging_nan_inf_filter: True
+logging_steps: 10
+logging_strategy: steps
+lr_scheduler_type: linear
+max_grad_norm: 1.0
+max_steps: -1
+metric_for_best_model: f1
+mp_parameters: 
+no_cuda: False
+num_train_epochs: 10.0
+optim: adamw_torch
+optim_args: None
+output_dir: /root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/debug1118
+overwrite_output_dir: False
+past_index: -1
+per_device_eval_batch_size: 16
+per_device_train_batch_size: 16
+per_gpu_eval_batch_size: None
+per_gpu_train_batch_size: None
+prediction_loss_only: False
+push_to_hub: False
+push_to_hub_model_id: None
+push_to_hub_organization: None
+push_to_hub_token: None
+ray_scope: last
+remove_unused_columns: False
+report_to: []
+resume_from_checkpoint: None
+run_name: debug1118
+save_on_each_node: False
+save_safetensors: False
+save_steps: 500
+save_strategy: epoch
+save_total_limit: 10
+seed: 42
+sharded_ddp: []
+skip_memory_metrics: True
+task_metrics: span
+test_only: False
+tf32: None
+torch_compile: False
+torch_compile_backend: None
+torch_compile_mode: None
+torchdynamo: None
+tpu_metrics_debug: False
+tpu_num_cores: None
+use_cpu: False
+use_ipex: False
+use_legacy_prediction_loop: False
+use_mps_device: False
+verbose_debug: True
+warmup_ratio: 0.1
+warmup_steps: 0
+weight_decay: 0.01
+2025/11/18 13:19:39 - root - INFO - data args:
+2025/11/18 13:19:39 - root - INFO - data_path: /root/data1/lwtdisk/UIE202509/RexUIE/Data
+empty_sampling_rate: 1
+hint_max_len: 256
+in_low_res: False
+info_type_max_len: 125
+max_len: 512
+negative_sampling_rate: 1
+prefix_string_max_len: 125
+stride_len: 32
+2025/11/18 13:19:39 - root - INFO - model args:
+2025/11/18 13:19:39 - root - INFO - attention_probs_dropout_prob: 0.3
+hidden_dropout_prob: 0.3
+hidden_size: 1024
+num_attention_heads: 1
+2025/11/18 13:19:39 - root - INFO - loading tokenizer from /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+2025/11/18 13:19:39 - root - INFO - loading model from /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+2025/11/18 13:19:40 - root - INFO - loading checkpoint from /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+2025/11/18 13:19:41 - root - INFO - Loading data from /root/data1/lwtdisk/UIE202509/RexUIE/Data/train.json
+2025/11/18 13:19:41 - root - INFO - Tokenizing data and dump to /root/data1/lwtdisk/UIE202509/RexUIE/Data/tokenized_train.json
+2025/11/18 13:19:41 - root - WARNING - rank 0 tokenizing done
+2025/11/18 13:19:41 - root - INFO - Merging tokenized data from each process !
+2025/11/18 13:19:41 - root - INFO - Merge Done and delete temp files!
+2025/11/18 13:19:42 - root - INFO - Loading data from /root/data1/lwtdisk/UIE202509/RexUIE/Data/dev.json
+2025/11/18 13:19:42 - root - INFO - data loading finished
+2025/11/18 13:19:42 - root - INFO - initializing trainer
+2025/11/18 13:19:43 - root - INFO - ********************
+2025/11/18 13:19:43 - root - INFO - for debug at global step 0
+2025/11/18 13:19:43 - root - INFO - ----------
+2025/11/18 13:19:43 - root - INFO - sample 0 sent: [CLS] [PREFIX] 疾 病 : 鸡 突 变 膝 螨 [TYPE] 临 床 症 状 ( 症 状 ) [PREFIX] 鸡 类 型 : 鸡 只 [TYPE] 发 病 症 状 ( 症 状 ) [SEP] 鸡 突 变 膝 螨 如 不 及 时 治 疗 ， 可 引 起 关 节 炎 ， 趾 骨 坏 死 而 发 生 畸 形 ， 鸡 只 行 走 困 难 ， 采 食 下 降 ， 生 长 缓 慢 ， 产 蛋 下 降 。 [SEP] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD]
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: [TYPE](临) -> 炎(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: [TYPE](临) -> 死(而)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: [TYPE](临) -> 形(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: [TYPE](临) -> 难(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: [TYPE](临) -> 降(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: [TYPE](临) -> 慢(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: [TYPE](临) -> 降(。)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: [TYPE](发) -> 难(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 关(节) -> [TYPE](临)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 关(节) -> 炎(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 趾(骨) -> [TYPE](临)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 趾(骨) -> 死(而)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 畸(形) -> [TYPE](临)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 畸(形) -> 形(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 行(走) -> [TYPE](临)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 行(走) -> [TYPE](发)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 行(走) -> 难(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 采(食) -> [TYPE](临)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 采(食) -> 降(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 生(长) -> [TYPE](临)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 生(长) -> 慢(，)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 产(蛋) -> [TYPE](临)
+2025/11/18 13:19:43 - root - INFO - sample 0 bound: 产(蛋) -> 降(。)
+2025/11/18 13:19:43 - root - INFO - ********************
+2025/11/18 13:19:50 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:19:50 - root - INFO -   Num examples = 50
+2025/11/18 13:19:50 - root - INFO -   Batch size = 16
+2025/11/18 13:19:52 - root - INFO - metric span ...
+2025/11/18 13:19:52 - root - INFO - {'eval_precision': 0.4600638977634313, 'eval_recall': 0.3144104803492763, 'eval_f1': 0.37354085598279996, 'eval_pred_num': 313, 'eval_gold_num': 458, 'eval_correct_num': 144, 'eval_runtime': 2.1026, 'eval_samples_per_second': 23.78, 'eval_steps_per_second': 1.902}
+2025/11/18 13:20:00 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:20:00 - root - INFO -   Num examples = 50
+2025/11/18 13:20:00 - root - INFO -   Batch size = 16
+2025/11/18 13:20:02 - root - INFO - metric span ...
+2025/11/18 13:20:02 - root - INFO - {'eval_precision': 0.6984924623112069, 'eval_recall': 0.30349344978159315, 'eval_f1': 0.42313546418899617, 'eval_pred_num': 199, 'eval_gold_num': 458, 'eval_correct_num': 139, 'eval_runtime': 1.7696, 'eval_samples_per_second': 28.255, 'eval_steps_per_second': 2.26}
+2025/11/18 13:20:02 - root - INFO - Achieves best performance, 0.4231 higher than 0.3735
+2025/11/18 13:20:10 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:20:10 - root - INFO -   Num examples = 50
+2025/11/18 13:20:10 - root - INFO -   Batch size = 16
+2025/11/18 13:20:12 - root - INFO - metric span ...
+2025/11/18 13:20:12 - root - INFO - {'eval_precision': 0.6389776357825435, 'eval_recall': 0.43668122270732823, 'eval_f1': 0.5188067444393122, 'eval_pred_num': 313, 'eval_gold_num': 458, 'eval_correct_num': 200, 'eval_runtime': 1.8253, 'eval_samples_per_second': 27.393, 'eval_steps_per_second': 2.191}
+2025/11/18 13:20:12 - root - INFO - Achieves best performance, 0.5188 higher than 0.4231
+2025/11/18 13:20:20 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:20:20 - root - INFO -   Num examples = 50
+2025/11/18 13:20:20 - root - INFO -   Batch size = 16
+2025/11/18 13:20:22 - root - INFO - metric span ...
+2025/11/18 13:20:22 - root - INFO - {'eval_precision': 0.6352583586624209, 'eval_recall': 0.456331877729158, 'eval_f1': 0.5311308766983495, 'eval_pred_num': 329, 'eval_gold_num': 458, 'eval_correct_num': 209, 'eval_runtime': 1.816, 'eval_samples_per_second': 27.533, 'eval_steps_per_second': 2.203}
+2025/11/18 13:20:22 - root - INFO - Achieves best performance, 0.5311 higher than 0.5188
+2025/11/18 13:20:30 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:20:30 - root - INFO -   Num examples = 50
+2025/11/18 13:20:30 - root - INFO -   Batch size = 16
+2025/11/18 13:20:32 - root - INFO - metric span ...
+2025/11/18 13:20:32 - root - INFO - {'eval_precision': 0.6754385964910306, 'eval_recall': 0.5043668122269641, 'eval_f1': 0.577499999950907, 'eval_pred_num': 342, 'eval_gold_num': 458, 'eval_correct_num': 231, 'eval_runtime': 1.8572, 'eval_samples_per_second': 26.923, 'eval_steps_per_second': 2.154}
+2025/11/18 13:20:32 - root - INFO - Achieves best performance, 0.5775 higher than 0.5311
+2025/11/18 13:20:41 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:20:41 - root - INFO -   Num examples = 50
+2025/11/18 13:20:41 - root - INFO -   Batch size = 16
+2025/11/18 13:20:42 - root - INFO - metric span ...
+2025/11/18 13:20:42 - root - INFO - {'eval_precision': 0.6273972602738007, 'eval_recall': 0.49999999999989087, 'eval_f1': 0.5565006074839176, 'eval_pred_num': 365, 'eval_gold_num': 458, 'eval_correct_num': 229, 'eval_runtime': 1.8514, 'eval_samples_per_second': 27.007, 'eval_steps_per_second': 2.161}
+2025/11/18 13:20:51 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:20:51 - root - INFO -   Num examples = 50
+2025/11/18 13:20:51 - root - INFO -   Batch size = 16
+2025/11/18 13:20:52 - root - INFO - metric span ...
+2025/11/18 13:20:52 - root - INFO - {'eval_precision': 0.6225895316802693, 'eval_recall': 0.49344978165928094, 'eval_f1': 0.5505481120090007, 'eval_pred_num': 363, 'eval_gold_num': 458, 'eval_correct_num': 226, 'eval_runtime': 1.8573, 'eval_samples_per_second': 26.921, 'eval_steps_per_second': 2.154}
+2025/11/18 13:21:01 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:21:01 - root - INFO -   Num examples = 50
+2025/11/18 13:21:01 - root - INFO -   Batch size = 16
+2025/11/18 13:21:03 - root - INFO - metric span ...
+2025/11/18 13:21:03 - root - INFO - {'eval_precision': 0.6142131979693872, 'eval_recall': 0.5283842794758672, 'eval_f1': 0.5680751173210409, 'eval_pred_num': 394, 'eval_gold_num': 458, 'eval_correct_num': 242, 'eval_runtime': 1.8482, 'eval_samples_per_second': 27.054, 'eval_steps_per_second': 2.164}
+2025/11/18 13:21:11 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:21:11 - root - INFO -   Num examples = 50
+2025/11/18 13:21:11 - root - INFO -   Batch size = 16
+2025/11/18 13:21:13 - root - INFO - metric span ...
+2025/11/18 13:21:13 - root - INFO - {'eval_precision': 0.6455026455024747, 'eval_recall': 0.5327510917029404, 'eval_f1': 0.5837320573665862, 'eval_pred_num': 378, 'eval_gold_num': 458, 'eval_correct_num': 244, 'eval_runtime': 1.8408, 'eval_samples_per_second': 27.162, 'eval_steps_per_second': 2.173}
+2025/11/18 13:21:13 - root - INFO - Achieves best performance, 0.5837 higher than 0.5775
+2025/11/18 13:21:22 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:21:22 - root - INFO -   Num examples = 50
+2025/11/18 13:21:22 - root - INFO -   Batch size = 16
+2025/11/18 13:21:24 - root - INFO - metric span ...
+2025/11/18 13:21:24 - root - INFO - {'eval_precision': 0.6281407035174301, 'eval_recall': 0.5458515283841603, 'eval_f1': 0.5841121494828194, 'eval_pred_num': 398, 'eval_gold_num': 458, 'eval_correct_num': 250, 'eval_runtime': 1.8251, 'eval_samples_per_second': 27.395, 'eval_steps_per_second': 2.192}
+2025/11/18 13:21:24 - root - INFO - Achieves best performance, 0.5841 higher than 0.5837
+2025/11/18 13:21:28 - root - INFO - ***** Running Test *****
+2025/11/18 13:21:28 - root - INFO -   Num examples = 50
+2025/11/18 13:21:28 - root - INFO -   Batch size = 16
+2025/11/18 13:21:29 - root - INFO - metric span ...
+2025/11/18 13:21:29 - root - INFO - {'test_precision': 0.6297229219141991, 'test_recall': 0.5458515283841603, 'test_f1': 0.5847953215875447, 'test_pred_num': 397, 'test_gold_num': 458, 'test_correct_num': 250, 'test_runtime': 1.8297, 'test_samples_per_second': 27.327, 'test_steps_per_second': 2.186}
+2025/11/18 13:21:29 - root - INFO - {'test_precision': 0.6297229219141991, 'test_recall': 0.5458515283841603, 'test_f1': 0.5847953215875447, 'test_pred_num': 397, 'test_gold_num': 458, 'test_correct_num': 250, 'test_runtime': 1.8297, 'test_samples_per_second': 27.327, 'test_steps_per_second': 2.186}
+2025/11/18 13:28:15 - root - INFO - output dir for rank 0: /root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/debug1118
+2025/11/18 13:28:15 - root - INFO - training args:
+2025/11/18 13:28:15 - root - INFO - __cached__setup_devices: cuda:0
+_n_gpu: 1
+adafactor: False
+adam_beta1: 0.9
+adam_beta2: 0.999
+adam_epsilon: 1e-08
+auto_find_batch_size: False
+bert_model_dir: /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+bf16: False
+bf16_full_eval: False
+data_seed: None
+dataloader_drop_last: False
+dataloader_num_workers: 0
+dataloader_pin_memory: True
+ddp_backend: None
+ddp_broadcast_buffers: None
+ddp_bucket_cap_mb: None
+ddp_find_unused_parameters: None
+ddp_timeout: 43200
+debug: []
+deepspeed: None
+deepspeed_plugin: None
+disable_tqdm: False
+dispatch_batches: None
+distributed_state: Distributed environment: MULTI_GPU  Backend: nccl
+Num processes: 1
+Process index: 0
+Local process index: 0
+Device: cuda:0
+
+do_eval: True
+do_predict: False
+do_pretrain: False
+do_train: True
+eval_accumulation_steps: None
+eval_delay: 0
+eval_steps: None
+evaluation_strategy: epoch
+fp16: True
+fp16_backend: auto
+fp16_full_eval: False
+fp16_opt_level: O1
+fsdp: []
+fsdp_config: {'min_num_params': 0, 'xla': False, 'xla_fsdp_grad_ckpt': False}
+fsdp_min_num_params: 0
+fsdp_transformer_layer_cls_to_wrap: None
+full_determinism: False
+gradient_accumulation_steps: 1
+gradient_checkpointing: False
+greater_is_better: True
+group_by_length: False
+half_precision_backend: auto
+hub_always_push: False
+hub_model_id: None
+hub_private_repo: False
+hub_strategy: every_save
+hub_token: None
+ignore_data_skip: False
+include_inputs_for_metrics: False
+jit_mode_eval: False
+label_names: None
+label_smoothing_factor: 0.0
+learning_rate: 2e-05
+length_column_name: length
+load_best_model_at_end: True
+load_checkpoint: /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+local_rank: 0
+log_level: info
+log_level_replica: warning
+log_on_each_node: True
+logging_dir: /root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/runs/Nov18_13-28-15_74c570b27e11
+logging_first_step: False
+logging_nan_inf_filter: True
+logging_steps: 10
+logging_strategy: steps
+lr_scheduler_type: linear
+max_grad_norm: 1.0
+max_steps: -1
+metric_for_best_model: f1
+mp_parameters: 
+no_cuda: False
+num_train_epochs: 10.0
+optim: adamw_torch
+optim_args: None
+output_dir: /root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/debug1118
+overwrite_output_dir: False
+past_index: -1
+per_device_eval_batch_size: 16
+per_device_train_batch_size: 16
+per_gpu_eval_batch_size: None
+per_gpu_train_batch_size: None
+prediction_loss_only: False
+push_to_hub: False
+push_to_hub_model_id: None
+push_to_hub_organization: None
+push_to_hub_token: None
+ray_scope: last
+remove_unused_columns: False
+report_to: []
+resume_from_checkpoint: None
+run_name: debug1118
+save_on_each_node: False
+save_safetensors: False
+save_steps: 500
+save_strategy: epoch
+save_total_limit: 10
+seed: 42
+sharded_ddp: []
+skip_memory_metrics: True
+task_metrics: span
+test_only: False
+tf32: None
+torch_compile: False
+torch_compile_backend: None
+torch_compile_mode: None
+torchdynamo: None
+tpu_metrics_debug: False
+tpu_num_cores: None
+use_cpu: False
+use_ipex: False
+use_legacy_prediction_loop: False
+use_mps_device: False
+verbose_debug: True
+warmup_ratio: 0.1
+warmup_steps: 0
+weight_decay: 0.01
+2025/11/18 13:28:15 - root - INFO - data args:
+2025/11/18 13:28:15 - root - INFO - data_path: /root/data1/lwtdisk/UIE202509/RexUIE/Data
+empty_sampling_rate: 1
+hint_max_len: 256
+in_low_res: False
+info_type_max_len: 125
+max_len: 512
+negative_sampling_rate: 1
+prefix_string_max_len: 125
+stride_len: 32
+2025/11/18 13:28:15 - root - INFO - model args:
+2025/11/18 13:28:15 - root - INFO - attention_probs_dropout_prob: 0.3
+hidden_dropout_prob: 0.3
+hidden_size: 1024
+num_attention_heads: 1
+2025/11/18 13:28:15 - root - INFO - loading tokenizer from /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+2025/11/18 13:28:15 - root - INFO - loading model from /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+2025/11/18 13:28:17 - root - INFO - loading checkpoint from /root/data1/lwtdisk/UIE202509/RexUIE/nlp_deberta_rex-uninlu_chinese-base
+2025/11/18 13:28:17 - root - INFO - Loading data from /root/data1/lwtdisk/UIE202509/RexUIE/Data/train.json
+2025/11/18 13:28:17 - root - INFO - Tokenizing data and dump to /root/data1/lwtdisk/UIE202509/RexUIE/Data/tokenized_train.json
+2025/11/18 13:28:17 - root - WARNING - rank 0 tokenizing done
+2025/11/18 13:28:17 - root - INFO - Merging tokenized data from each process !
+2025/11/18 13:28:17 - root - INFO - Merge Done and delete temp files!
+2025/11/18 13:28:18 - root - INFO - Loading data from /root/data1/lwtdisk/UIE202509/RexUIE/Data/dev.json
+2025/11/18 13:28:18 - root - INFO - data loading finished
+2025/11/18 13:28:18 - root - INFO - initializing trainer
+2025/11/18 13:28:19 - root - INFO - ********************
+2025/11/18 13:28:19 - root - INFO - for debug at global step 0
+2025/11/18 13:28:19 - root - INFO - ----------
+2025/11/18 13:28:19 - root - INFO - sample 0 sent: [CLS] [PREFIX] 疾 病 : 鸡 突 变 膝 螨 [TYPE] 临 床 症 状 ( 症 状 ) [PREFIX] 鸡 类 型 : 鸡 只 [TYPE] 发 病 症 状 ( 症 状 ) [SEP] 鸡 突 变 膝 螨 如 不 及 时 治 疗 ， 可 引 起 关 节 炎 ， 趾 骨 坏 死 而 发 生 畸 形 ， 鸡 只 行 走 困 难 ， 采 食 下 降 ， 生 长 缓 慢 ， 产 蛋 下 降 。 [SEP] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD] [PAD]
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: [TYPE](临) -> 炎(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: [TYPE](临) -> 死(而)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: [TYPE](临) -> 形(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: [TYPE](临) -> 难(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: [TYPE](临) -> 降(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: [TYPE](临) -> 慢(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: [TYPE](临) -> 降(。)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: [TYPE](发) -> 难(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 关(节) -> [TYPE](临)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 关(节) -> 炎(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 趾(骨) -> [TYPE](临)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 趾(骨) -> 死(而)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 畸(形) -> [TYPE](临)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 畸(形) -> 形(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 行(走) -> [TYPE](临)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 行(走) -> [TYPE](发)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 行(走) -> 难(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 采(食) -> [TYPE](临)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 采(食) -> 降(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 生(长) -> [TYPE](临)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 生(长) -> 慢(，)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 产(蛋) -> [TYPE](临)
+2025/11/18 13:28:19 - root - INFO - sample 0 bound: 产(蛋) -> 降(。)
+2025/11/18 13:28:19 - root - INFO - ********************
+2025/11/18 13:28:26 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:28:26 - root - INFO -   Num examples = 50
+2025/11/18 13:28:26 - root - INFO -   Batch size = 16
+2025/11/18 13:28:28 - root - INFO - metric span ...
+2025/11/18 13:28:28 - root - INFO - {'eval_precision': 0.46451612903210826, 'eval_recall': 0.3144104803492763, 'eval_f1': 0.37499999995175914, 'eval_pred_num': 310, 'eval_gold_num': 458, 'eval_correct_num': 144, 'eval_runtime': 2.0726, 'eval_samples_per_second': 24.125, 'eval_steps_per_second': 1.93}
+2025/11/18 13:28:36 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:28:36 - root - INFO -   Num examples = 50
+2025/11/18 13:28:36 - root - INFO -   Batch size = 16
+2025/11/18 13:28:37 - root - INFO - metric span ...
+2025/11/18 13:28:37 - root - INFO - {'eval_precision': 0.7014925373130839, 'eval_recall': 0.3078602620086664, 'eval_f1': 0.42792109252196614, 'eval_pred_num': 201, 'eval_gold_num': 458, 'eval_correct_num': 141, 'eval_runtime': 1.7473, 'eval_samples_per_second': 28.615, 'eval_steps_per_second': 2.289}
+2025/11/18 13:28:37 - root - INFO - Achieves best performance, 0.4279 higher than 0.3750
+2025/11/18 13:28:46 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:28:46 - root - INFO -   Num examples = 50
+2025/11/18 13:28:46 - root - INFO -   Batch size = 16
+2025/11/18 13:28:47 - root - INFO - metric span ...
+2025/11/18 13:28:47 - root - INFO - {'eval_precision': 0.6389776357825435, 'eval_recall': 0.43668122270732823, 'eval_f1': 0.5188067444393122, 'eval_pred_num': 313, 'eval_gold_num': 458, 'eval_correct_num': 200, 'eval_runtime': 1.7918, 'eval_samples_per_second': 27.905, 'eval_steps_per_second': 2.232}
+2025/11/18 13:28:47 - root - INFO - Achieves best performance, 0.5188 higher than 0.4279
+2025/11/18 13:28:56 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:28:56 - root - INFO -   Num examples = 50
+2025/11/18 13:28:56 - root - INFO -   Batch size = 16
+2025/11/18 13:28:57 - root - INFO - metric span ...
+2025/11/18 13:28:57 - root - INFO - {'eval_precision': 0.6352583586624209, 'eval_recall': 0.456331877729158, 'eval_f1': 0.5311308766983495, 'eval_pred_num': 329, 'eval_gold_num': 458, 'eval_correct_num': 209, 'eval_runtime': 1.7863, 'eval_samples_per_second': 27.991, 'eval_steps_per_second': 2.239}
+2025/11/18 13:28:57 - root - INFO - Achieves best performance, 0.5311 higher than 0.5188
+2025/11/18 13:29:06 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:29:06 - root - INFO -   Num examples = 50
+2025/11/18 13:29:06 - root - INFO -   Batch size = 16
+2025/11/18 13:29:07 - root - INFO - metric span ...
+2025/11/18 13:29:07 - root - INFO - {'eval_precision': 0.6734693877549057, 'eval_recall': 0.5043668122269641, 'eval_f1': 0.576779026168115, 'eval_pred_num': 343, 'eval_gold_num': 458, 'eval_correct_num': 231, 'eval_runtime': 1.8222, 'eval_samples_per_second': 27.439, 'eval_steps_per_second': 2.195}
+2025/11/18 13:29:07 - root - INFO - Achieves best performance, 0.5768 higher than 0.5311
+2025/11/18 13:29:16 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:29:16 - root - INFO -   Num examples = 50
+2025/11/18 13:29:16 - root - INFO -   Batch size = 16
+2025/11/18 13:29:18 - root - INFO - metric span ...
+2025/11/18 13:29:18 - root - INFO - {'eval_precision': 0.6273972602738007, 'eval_recall': 0.49999999999989087, 'eval_f1': 0.5565006074839176, 'eval_pred_num': 365, 'eval_gold_num': 458, 'eval_correct_num': 229, 'eval_runtime': 1.8163, 'eval_samples_per_second': 27.528, 'eval_steps_per_second': 2.202}
+2025/11/18 13:29:26 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:29:26 - root - INFO -   Num examples = 50
+2025/11/18 13:29:26 - root - INFO -   Batch size = 16
+2025/11/18 13:29:28 - root - INFO - metric span ...
+2025/11/18 13:29:28 - root - INFO - {'eval_precision': 0.6225895316802693, 'eval_recall': 0.49344978165928094, 'eval_f1': 0.5505481120090007, 'eval_pred_num': 363, 'eval_gold_num': 458, 'eval_correct_num': 226, 'eval_runtime': 1.8174, 'eval_samples_per_second': 27.512, 'eval_steps_per_second': 2.201}
+2025/11/18 13:29:36 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:29:36 - root - INFO -   Num examples = 50
+2025/11/18 13:29:36 - root - INFO -   Batch size = 16
+2025/11/18 13:29:38 - root - INFO - metric span ...
+2025/11/18 13:29:38 - root - INFO - {'eval_precision': 0.6157760814247797, 'eval_recall': 0.5283842794758672, 'eval_f1': 0.5687426556493353, 'eval_pred_num': 393, 'eval_gold_num': 458, 'eval_correct_num': 242, 'eval_runtime': 1.8087, 'eval_samples_per_second': 27.644, 'eval_steps_per_second': 2.212}
+2025/11/18 13:29:46 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:29:46 - root - INFO -   Num examples = 50
+2025/11/18 13:29:46 - root - INFO -   Batch size = 16
+2025/11/18 13:29:48 - root - INFO - metric span ...
+2025/11/18 13:29:48 - root - INFO - {'eval_precision': 0.6445623342173357, 'eval_recall': 0.5305676855894038, 'eval_f1': 0.5820359280940436, 'eval_pred_num': 377, 'eval_gold_num': 458, 'eval_correct_num': 243, 'eval_runtime': 1.7892, 'eval_samples_per_second': 27.946, 'eval_steps_per_second': 2.236}
+2025/11/18 13:29:48 - root - INFO - Achieves best performance, 0.5820 higher than 0.5768
+2025/11/18 13:29:57 - root - INFO - ***** Running Evaluation *****
+2025/11/18 13:29:57 - root - INFO -   Num examples = 50
+2025/11/18 13:29:57 - root - INFO -   Batch size = 16
+2025/11/18 13:29:59 - root - INFO - metric span ...
+2025/11/18 13:29:59 - root - INFO - {'eval_precision': 0.6281407035174301, 'eval_recall': 0.5458515283841603, 'eval_f1': 0.5841121494828194, 'eval_pred_num': 398, 'eval_gold_num': 458, 'eval_correct_num': 250, 'eval_runtime': 1.8198, 'eval_samples_per_second': 27.475, 'eval_steps_per_second': 2.198}
+2025/11/18 13:29:59 - root - INFO - Achieves best performance, 0.5841 higher than 0.5820
+2025/11/18 13:30:01 - root - INFO - ***** Running Test *****
+2025/11/18 13:30:01 - root - INFO -   Num examples = 50
+2025/11/18 13:30:01 - root - INFO -   Batch size = 16
+2025/11/18 13:30:03 - root - INFO - metric span ...
+2025/11/18 13:30:03 - root - INFO - {'test_precision': 0.6297229219141991, 'test_recall': 0.5458515283841603, 'test_f1': 0.5847953215875447, 'test_pred_num': 397, 'test_gold_num': 458, 'test_correct_num': 250, 'test_runtime': 1.8347, 'test_samples_per_second': 27.253, 'test_steps_per_second': 2.18}
+2025/11/18 13:30:03 - root - INFO - {'test_precision': 0.6297229219141991, 'test_recall': 0.5458515283841603, 'test_f1': 0.5847953215875447, 'test_pred_num': 397, 'test_gold_num': 458, 'test_correct_num': 250, 'test_runtime': 1.8347, 'test_samples_per_second': 27.253, 'test_steps_per_second': 2.18}

@@ -1,0 +1,61 @@
+{
+  "best_metric": 0.5188067444393122,
+  "best_model_checkpoint": "/root/data1/lwtdisk/UIE202509/RexUIE/log/debug1118/debug1118/checkpoint-78",
+  "epoch": 3.0,
+  "eval_steps": 500,
+  "global_step": 78,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.38,
+      "learning_rate": 4.615384615384616e-06,
+      "loss": 7.9119,
+      "step": 10
+    },
+    {
+      "epoch": 0.77,
+      "learning_rate": 1.230769230769231e-05,
+      "loss": 6.443,
+      "step": 20
+    },
+    {
+      "epoch": 1.15,
+      "learning_rate": 2e-05,
+      "loss": 5.3057,
+      "step": 30
+    },
+    {
+      "epoch": 1.54,
+      "learning_rate": 1.914529914529915e-05,
+      "loss": 4.9857,
+      "step": 40
+    },
+    {
+      "epoch": 1.92,
+      "learning_rate": 1.829059829059829e-05,
+      "loss": 4.6495,
+      "step": 50
+    },
+    {
+      "epoch": 2.31,
+      "learning_rate": 1.7435897435897438e-05,
+      "loss": 4.668,
+      "step": 60
+    },
+    {
+      "epoch": 2.69,
+      "learning_rate": 1.6581196581196585e-05,
+      "loss": 4.0075,
+      "step": 70
+    }
+  ],
+  "logging_steps": 10,
+  "max_steps": 260,
+  "num_train_epochs": 10,
+  "save_steps": 500,
+  "total_flos": 0.0,
+  "trial_name": null,
+  "trial_params": null
+}
